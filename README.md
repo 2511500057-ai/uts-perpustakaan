@@ -137,7 +137,7 @@ Berikut merupakan rancangan ERD Sistem Informasi Perpustakaan.
 3. Buka aplikasi Laragon.
 4. Klik **Start All** untuk menjalankan Apache dan MySQL.
 5. Buka phpMyAdmin melalui browser.
-6. Import file `database/perpustakaan.sql`.
+6. Import file `database/schema.sql`.
 7. Pastikan database berhasil dibuat dan seluruh tabel berhasil diimport.
 8. Periksa konfigurasi koneksi database pada file `config.php`.
 9. Buka project menggunakan Visual Studio Code.
